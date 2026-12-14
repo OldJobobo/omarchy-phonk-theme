@@ -1,0 +1,131 @@
+# Phonk (D02): deep tinted nocturnal surfaces, vibrant phosphor green borders, Xerox flyer text.
+
+[bar]
+background = "#170c28"
+background-alpha = 0.92
+text = "#f0ece1"
+active = "#4aff3b"
+scale-with-font = true
+size-horizontal = 26
+size-vertical = 28
+
+[hyprland]
+active-border = "#4aff3b #ff8c2b 45deg"
+active-border-foreground = "#f0ece1"
+
+[controls]
+normal-color = "#b8b0c8"
+normal-fill-alpha = 0.04
+normal-border = "#685b86"
+normal-border-width = 1
+normal-border-alpha = 0.50
+hover-cursor-color = "#faf7f0"
+hover-cursor-fill-alpha = 0.08
+hover-cursor-border = "#3adbe8"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.70
+focus-color = "#faf7f0"
+focus-fill-alpha = 0.08
+focus-border = "#4aff3b"
+focus-border-width = 1
+focus-border-alpha = 1.0
+selected-color = "#ffffff"
+selected-fill-alpha = 0.22
+selected-border = "#4aff3b"
+selected-border-width = "0 0 0 2"
+selected-border-alpha = 1.0
+pressed-fill-alpha = 0.28
+selection-fill-alpha = 0.36
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background = "#170c28"
+background-alpha = 0.96
+text = "#f0ece1"
+border = "hyprland.active-border"
+border-alpha = 0.94
+border-width = 2
+
+[tooltip]
+background = "#261840"
+background-alpha = 0.98
+text = "#f0ece1"
+border = "#685b86"
+border-alpha = 0.85
+
+[notifications]
+background = "#170c28"
+background-alpha = 0.96
+text = "#f0ece1"
+border = "hyprland.active-border"
+border-alpha = 0.94
+border-width = 2
+countdown = "#3adbe8"
+
+[launcher]
+background = "#170c28"
+background-alpha = 0.96
+text = "#b8b0c8"
+border = "hyprland.active-border"
+border-alpha = 0.94
+scrim = "#0b0514"
+scrim-alpha = 0.64
+selected-background = "#3b2878"
+selected-background-alpha = 0.92
+selected-text = "#ffffff"
+selected-border = "#4aff3b"
+selected-border-alpha = 1.0
+
+[menu]
+background = "#170c28"
+background-alpha = 0.97
+text = "#b8b0c8"
+border = "hyprland.active-border"
+border-alpha = 0.94
+scrim = "#0b0514"
+scrim-alpha = 0.62
+selected-background = "#3b2878"
+selected-background-alpha = 0.92
+selected-text = "#ffffff"
+selected-border = "#4aff3b"
+selected-border-alpha = 1.0
+
+[polkit]
+background = "#170c28"
+background-alpha = 0.97
+text = "#f0ece1"
+text-error = "#ff6e7e"
+border = "hyprland.active-border"
+border-error = "#ff3d54"
+border-alpha = 1.0
+scrim = "#0b0514"
+scrim-alpha = 0.70
+accent = "#4aff3b"
+
+[lock]
+background = "#170c28"
+background-alpha = 0.90
+text = "#f0ece1"
+placeholder = "#b8b0c8"
+text-error = "#ff6e7e"
+border = "#685b86"
+border-active = "hyprland.active-border"
+border-error = "#ff3d54"
+border-alpha = 1.0
+selection = "#4aff3b"
+selection-alpha = 0.35
+
+[image-picker]
+scrim = "#0b0514"
+scrim-alpha = 0.56
+text = "#f0ece1"
+selected-border = "#4aff3b"
+selected-border-alpha = 1.0
+unselected-border = "#685b86"
+unselected-border-alpha = 0.55

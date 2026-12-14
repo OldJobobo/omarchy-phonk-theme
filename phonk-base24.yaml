@@ -1,0 +1,36 @@
+system: "base24"
+name: "Phonk"
+slug: "phonk"
+author: "OldJobobo"
+variant: "dark"
+
+palette:
+  # --- midnight tape & xerox flyer neutral ramp ---
+  base00: "#170C28" # Midnight Ground    - default background
+  base01: "#261840" # Concrete Deck      - lighter background
+  base02: "#3B2878" # Tape Bleed         - selection background
+  base03: "#685B86" # Cassette Hiss      - comments / muted
+  base04: "#B8B0C8" # Xerox Toner        - dark foreground
+  base05: "#F0ECE1" # Bootleg Flyer      - default foreground
+  base06: "#FAF7F0" # High-Beam Chalk    - light foreground
+  base07: "#FFFFFF" # Flashbulb White    - brightest foreground
+
+  # --- nightshot phosphor, taillight & vhs accents ---
+  base08: "#FF3D54" # Brake Crimson      - red / error
+  base09: "#FF8C2B" # Exhaust Backfire   - orange / constants
+  base0A: "#E2DF34" # Sodium Streetlamp  - yellow / classes / warning
+  base0B: "#4AFF3B" # NightShot Volt     - green / strings / accent
+  base0C: "#3ADBE8" # VHS Tracking Cyan  - cyan / support
+  base0D: "#4FA6FF" # VCR Cobalt         - blue / functions / info
+  base0E: "#9E7BFF" # Tape Ultraviolet   - magenta / keywords
+  base0F: "#A66A54" # Ferric Oxide       - brown / deprecated
+
+  # --- base24 extension ---
+  base10: "#11081E" # Sub-Bass Shadow    - darker background
+  base11: "#0B0514" # Dead Tape Void     - darkest background
+  base12: "#FF6E7E" # Nitrous Redline    - bright red
+  base13: "#F4F26E" # High-Beam Sodium   - bright yellow
+  base14: "#82FF78" # Overdrive Phosphor - bright green
+  base15: "#7AF0FA" # CRT Scanline Ice   - bright cyan
+  base16: "#82C4FF" # Headlight Cobalt   - bright blue
+  base17: "#BEA6FF" # Signal Violet      - bright magenta
