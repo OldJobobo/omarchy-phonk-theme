@@ -1,6 +1,8 @@
 # Phonk
 
-A dark Base24 theme for **Omarchy 4.5+** built around bruised royal eggplant (`#170C28`), NightShot phosphor green (`#4AFF3B`), molten exhaust orange (`#FF8C2B`), and brake-light crimson (`#FF3D54`). Ground-up 4K mixed-media midnight JDM drift, bombed graffiti architecture, 1990s OVA anime character plates, cockpit cassette, and Xerox zine artwork unified through Chromoth 0.4.0 analog background grading and GPU-accelerated oMorph motion loops.
+2:14 AM on the top deck. Rain on hot asphalt, a blown cassette deck rattling the dash at 120 BPM, and brake lights bleeding across wet concrete while the overhead tubes flicker awake.
+
+**Phonk** turns your Omarchy desktop into a midnight street-drift run—late-night JDM metal, 90s OVA grit, Xerox bootleg zines, and six animated 4K scenes that kick to the beat.
 
 ![Phonk desktop preview](preview.png)
 
